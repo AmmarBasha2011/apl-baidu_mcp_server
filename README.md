@@ -1,3 +1,5 @@
+Last updated: 2026-12-29
+
 # مكتبة baidu_mcp_server للغة APL
 
 مكتبة baidu_mcp_server للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `baidu_mcp_server`.
