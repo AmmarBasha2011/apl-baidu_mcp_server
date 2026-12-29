@@ -1,0 +1,20 @@
+{
+  "name": "baidu_mcp_server",
+  "package": "baidu-mcp-server",
+  "version": "1.0.0",
+  "title": "مكتبة baidu_mcp_server للغة APL",
+  "description": "مكتبة baidu_mcp_server للغة APL. كلمات عربية للغة APL تلف حزمة baidu_mcp_server.",
+  "entry": "baidu_mcp_server_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "baidu-mcp-server"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "baidu_mcp_server"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-baidu_mcp_server"
+}
